@@ -1,6 +1,6 @@
 {
   "name": "@portkit/sheet-guard",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Guard spreadsheet exports against formula (CSV) injection: sanitize cells and escape CSV.",
   "keywords": [
     "csv",

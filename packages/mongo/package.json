@@ -1,6 +1,6 @@
 {
   "name": "@portkit/mongo",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "MongoDB native driver helpers that replace what Mongoose does implicitly: zod codecs for ObjectId/Date, subdocument _id, _id to id serializer, populate, timestamps, zod to $jsonSchema.",
   "keywords": [
     "mongodb",

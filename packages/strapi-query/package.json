@@ -1,6 +1,6 @@
 {
   "name": "@portkit/strapi-query",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Translate Strapi v3 REST query parameters (_limit, _sort, _where, field_in, _contains, ...) into MongoDB filters, to keep the old API contract while moving off Strapi.",
   "keywords": [
     "migration",
