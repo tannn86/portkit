@@ -1,0 +1,15 @@
+packages:
+  - packages/*
+
+catalogMode: prefer
+
+catalog:
+  "@types/node": ^26.6.5
+  mongodb-memory-server: ^11.4.0
+  typescript: ^7.0.2
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vite-plus: 1.9.0
+overrides:
+  vite@*: "catalog:"
+allowBuilds:
+  mongodb-memory-server: true

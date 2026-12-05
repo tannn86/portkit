@@ -1,0 +1,32 @@
+name: Release
+
+# Publish one package: push a tag like `mongo@0.1.0`, `strapi-query@0.1.0` or `sheet-guard@0.1.0`.
+# Uses npm trusted publishing (OIDC): configure each package on npmjs.com to trust this workflow, no NPM_TOKEN needed.
+on:
+  push:
+    tags: ["*@*"]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm ready
+      - name: Publish
+        run: |
+          name="${GITHUB_REF_NAME%@*}"
+          version="${GITHUB_REF_NAME#*@}"
+          cd "packages/$name"
+          test "$(node -p "require('./package.json').version")" = "$version"
+          pnpm publish --access public --no-git-checks

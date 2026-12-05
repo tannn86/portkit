@@ -1,0 +1,52 @@
+{
+  "name": "@portkit/sheet-guard",
+  "version": "0.0.0",
+  "description": "Guard spreadsheet exports against formula (CSV) injection: sanitize cells and escape CSV.",
+  "keywords": [
+    "csv",
+    "csv-injection",
+    "excel",
+    "formula-injection",
+    "security",
+    "xlsx"
+  ],
+  "homepage": "https://github.com/tannn86/portkit/tree/main/packages/sheet-guard#readme",
+  "bugs": {
+    "url": "https://github.com/tannn86/portkit/issues"
+  },
+  "license": "MIT",
+  "author": "tannn86",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tannn86/portkit.git",
+    "directory": "packages/sheet-guard"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test",
+    "check": "vp check",
+    "prepublishOnly": "vp run build"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

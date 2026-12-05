@@ -1,0 +1,26 @@
+{
+  "name": "portkit",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Toolkit for porting off Strapi v3 and Mongoose onto the MongoDB native driver, plus spreadsheet export guards.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "ready": "vp check && vp run -r test && vp run -r build",
+    "test": "vp run -r test",
+    "build": "vp run -r build"
+  },
+  "devDependencies": {
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.20.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
